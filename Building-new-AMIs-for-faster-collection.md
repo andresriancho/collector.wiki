@@ -1,6 +1,7 @@
 Install the tool and setup your environment:
 ```
 gem install build-ubuntu-ami
+
 # Configure your AWS credentials
 #:default:
 #  :aws_access_key_id:     ...

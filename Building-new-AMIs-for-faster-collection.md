@@ -1,4 +1,4 @@
-Install the tool and setup your environment:
+Install [the tool](https://github.com/kickstarter/build-ubuntu-ami) and setup your environment:
 ```
 gem install build-ubuntu-ami
 

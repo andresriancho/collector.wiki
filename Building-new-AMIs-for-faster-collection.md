@@ -23,7 +23,9 @@ Build the AMI (in one command!)
 #    Make sure you have a security group called "build"
 #    Make sure you have a keypair called "build"
 #    --brand just specifies how the AMI name begins
-build-ubuntu-ami base_install.sh --group=build --key_name=build --brand=collector --size=25 --codename=trusty --flavor=m3.medium
+build-ubuntu-ami base_install.sh --group=build --key_name=build \
+                 --brand=collector --size=25 --codename=trusty \
+                 --flavor=m3.medium
 ```
 
 This process takes considerable time (around 8min with m1.small), a couple of hints:
